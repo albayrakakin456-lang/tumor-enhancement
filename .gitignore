@@ -1,0 +1,13 @@
+# Sanal ortam ve Python önbellekleri
+goruntu-env/
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Gradio'nun geçici dosyaları
+.gradio/
+flagged/
+
+# Eski model yedekleri (asıl model: tumor_unet.pt)
+*_25epok.pt

@@ -1,0 +1,14 @@
+# Arayüz (app.py) için
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+gradio
+numpy
+opencv-python
+scikit-image
+scipy
+matplotlib
+
+# Notebook (tumor_enhancement.ipynb) için ek olarak
+datasets
+pandas
+ipywidgets
